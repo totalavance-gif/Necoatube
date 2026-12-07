@@ -1,6 +1,6 @@
 # Monitor NewPipeExtractor — Necoatube
 
-> Actualizado automáticamente por el workflow Upstream. Última revisión: 2026-11-30 20:23 UTC.
+> Actualizado automáticamente por el workflow Upstream. Última revisión: 2026-12-07 20:54 UTC.
 
 | Señal | Estado | Detalle |
 |---|---|---|
