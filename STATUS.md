@@ -1,10 +1,10 @@
 # Monitor NewPipeExtractor — Necoatube
 
-> Actualizado automáticamente por el workflow Upstream. Última revisión: 2026-12-15 03:51 UTC.
+> Actualizado automáticamente por el workflow Upstream. Última revisión: 2026-12-21 16:59 UTC.
 
 | Señal | Estado | Detalle |
 |---|---|---|
-| Versión | ✅ al día | tenemos v0.27.1, última v0.27.1 |
+| Versión | 🆕 hay nueva | tenemos v0.27.1, última v0.27.2 |
 | Salud | ⚠️ no concluyente | búsqueda + resolve de video real |
 
 - [Runs del monitor](https://github.com/totalavance-gif/Necoatube/actions/workflows/upstream.yml)
